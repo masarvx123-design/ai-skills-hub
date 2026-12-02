@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مجمع سكيلز Antigravity | أدوات الموشن والمواقع والنسخ الذكي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        <span>Antigravity <strong>Skills Hub</strong></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#skills">السكيلز</a>
+        <a href="#how-to-use">طريقة الاستخدام</a>
+        <a href="#prompts">أمثلة جاهزة</a>
+      </nav>
+      <button id="copyAllCmdBtn" class="btn btn-primary btn-sm" type="button">
+        تثبيت الكل بأمر واحد
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        مبنية من أقوى مستودعات GitHub ومخصصة لـ Antigravity
+      </div>
+      <h1 class="hero-title">
+        مجمع السكيلز الخارقة
+        <span class="accent-text">في مكان واحد</span>
+      </h1>
+      <p class="hero-subtitle">
+        مكتبة شاملة تضم <strong id="heroSubtitleCount">699</strong> سكيل احترافية جاهزة للنسخ أو التحميل الفوري: أداة الموشن جرافيك الشاملة (مع أداة ماجد الزعابي)، ترسانة الكاروسيل والأزرار المتحركة للمواقع، استخراج التصاميم من الروابط والسكرين شوت، الباك إند وقواعد البيانات، تطبيقات الجوال، الأمن السيبراني، تحليل البيانات، التسويق، والذكاء الاصطناعي.
+      </p>
+      <div class="hero-actions">
+        <a href="#skills" class="btn btn-primary">تصفح السكيلز الآن</a>
+        <a href="#how-to-use" class="btn btn-secondary">شرح الاستخدام السهل</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" id="heroSkillsCount">699</span>
+          <span class="stat-label">سكيل احترافية</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">12</span>
+          <span class="stat-label">تخصصاً دقيقاً</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">5 AI</span>
+          <span class="stat-label">منصات ذكاء مدعومة</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">Auto CI</span>
+          <span class="stat-label">نشر ومزامنة تلقائية</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">السكيلز الجاهزة للتركيب (<span id="sectionSkillsCount">699</span> سكيل)</h2>
+          <p class="section-desc">ابحث بأكثر من كلمة، صفّي حسب التخصص أو التقنية أو الحالة، ورتّب النتائج بدقة ثم انسخ أو حمّل <code>SKILL.md</code>.</p>
+        </div>
+        <div class="search-wrap">
+          <input id="skillSearch" class="search-input" type="search" placeholder="ابحث بأكثر من كلمة (مثلاً: React Animation، PostgreSQL، Arabic)..." aria-label="بحث في السكيلز" />
+        </div>
+      </div>
+
+      <div class="filter-tabs" id="categoryTabs" style="margin-bottom: 16px;" role="tablist" aria-label="تصفية السكيلز حسب التخصص">
+        <button class="filter-btn active" data-filter="all" type="button">الكل (<span data-cat-count="all">699</span>)</button>
+        <button class="filter-btn filter-btn-bookmark" data-filter="bookmarks" type="button">★ المفضلة (<span id="bookmarkCount">0</span>)</button>
+        <button class="filter-btn" data-filter="ai" type="button">ذكاء ووكلاء (<span data-cat-count="ai">0</span>)</button>
+        <button class="filter-btn" data-filter="web" type="button">مواقع وUI (<span data-cat-count="web">0</span>)</button>
+        <button class="filter-btn" data-filter="backend" type="button">باك إند وقواعد بيانات (<span data-cat-count="backend">0</span>)</button>
+        <button class="filter-btn" data-filter="mobile" type="button">تطبيقات الجوال (<span data-cat-count="mobile">0</span>)</button>
+        <button class="filter-btn" data-filter="motion" type="button">موشن وصوت (<span data-cat-count="motion">0</span>)</button>
+        <button class="filter-btn" data-filter="games" type="button">ألعاب و3D (<span data-cat-count="games">0</span>)</button>
+        <button class="filter-btn" data-filter="security" type="button">أمن سيبراني (<span data-cat-count="security">0</span>)</button>
+        <button class="filter-btn" data-filter="data" type="button">بيانات وScrapers (<span data-cat-count="data">0</span>)</button>
+        <button class="filter-btn" data-filter="marketing" type="button">تسويق وSEO (<span data-cat-count="marketing">0</span>)</button>
+        <button class="filter-btn" data-filter="clone" type="button">نسخ وأفكار (<span data-cat-count="clone">0</span>)</button>
+        <button class="filter-btn" data-filter="code" type="button">برمجة وجودة (<span data-cat-count="code">0</span>)</button>
+        <button class="filter-btn" data-filter="tools" type="button">أدوات ونشر (<span data-cat-count="tools">0</span>)</button>
+      </div>
+
+      <!-- Advanced Sorting & Precision Filtering Bar -->
+      <div class="advanced-filter-bar">
+        <div class="filter-controls-row">
+          <div class="control-group">
+            <label for="statusFilter" class="control-label">الحالة:</label>
+            <select id="statusFilter" class="filter-select" aria-label="تصفية حسب الحالة">
+              <option value="all">جميع السكيلز</option>
+              <option value="new">المضافة حديثاً (510 سكيل)</option>
+              <option value="installed">مثبّتة على جهازك</option>
+              <option value="downloadable">جاهزة للتحميل</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <label for="sortBy" class="control-label">الترتيب:</label>
+            <select id="sortBy" class="filter-select" aria-label="ترتيب السكيلز">
+              <option value="default">الافتراضي (الموصى به)</option>
+              <option value="newest">الأحدث إضافةً أولاً</option>
+              <option value="installed">المثبّتة على جهازك أولاً</option>
+              <option value="alpha-asc">أبجدي (A → Z)</option>
+              <option value="alpha-desc">أبجدي (Z → A)</option>
+              <option value="tags-desc">الأكثر تقنيات ووسوماً</option>
+            </select>
+          </div>
+
+          <div class="results-meta">
+            <span id="resultsCountBadge" class="results-badge">عرض 699 سكيل</span>
+            <button id="resetFiltersBtn" class="btn btn-secondary btn-sm" type="button" hidden>إعادة ضبط الفلاتر ✕</button>
+          </div>
+        </div>
+
+        <div class="tag-chips-row" id="quickTagChips" aria-label="تصفية سريعة بالتقنية">
+          <span class="control-label" style="margin-inline-end: 4px;">تقنيات سريعة:</span>
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+
+      <div id="skillsGrid" class="skills-grid">
+        <!-- Populated dynamically by app.js -->
+      </div>
+
+      <div id="skillsPagination" class="skills-pagination" hidden>
+        <p id="paginationInfo" class="pagination-info"></p>
+        <div class="pagination-actions">
+          <button id="loadMoreBtn" class="btn btn-primary btn-sm" type="button">عرض المزيد</button>
+          <button id="showAllBtn" class="btn btn-secondary btn-sm" type="button">عرض الكل</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Super Easy Multi-AI How-To-Use Section -->
+  <section id="how-to-use" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">طريقة التحميل والاستخدام لأكثر من AI (بسهولة!)</h2>
+          <p class="section-desc">اختر برنامج الذكاء الاصطناعي الذي تستخدمه، وسنعرض لك المسار الصحيح وأمر التركيب وطريقة التشغيل.</p>
+        </div>
+        <div class="filter-tabs" id="aiTabs" role="tablist" aria-label="اختر منصة الذكاء الاصطناعي">
+          <button class="filter-btn active" data-ai="antigravity" type="button">Antigravity</button>
+          <button class="filter-btn" data-ai="claude" type="button">Claude Code</button>
+          <button class="filter-btn" data-ai="cursor" type="button">Cursor</button>
+          <button class="filter-btn" data-ai="windsurf" type="button">Windsurf</button>
+          <button class="filter-btn" data-ai="codex" type="button">Codex / Copilot</button>
+        </div>
+      </div>
+
+      <div id="aiGuidePanel" class="ai-guide-panel">
+        <!-- Populated dynamically by app.js -->
+      </div>
+
+      <div class="steps-grid" style="margin-top: 22px;">
+        <article class="step-card">
+          <div class="step-num">01</div>
+          <h3>حمّل أو انسخ أي سكيل</h3>
+          <p>من أي بطاقة فوق اضغط <strong>تحميل الملف</strong> أو <strong>نسخ السكيل</strong>، أو استخدم أمر التثبيت السريع الظاهر في الأعلى.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-num">02</div>
+          <h3>ضعها في مجلد الـ AI</h3>
+          <p>أنشئ مجلداً باسم السكيل داخل المسار المحدد لمنصتك، وضع داخله ملف <code>SKILL.md</code> (أو ملف القواعد حسب المنصة).</p>
+        </article>
+        <article class="step-card">
+          <div class="step-num">03</div>
+          <h3>اطلب باللهجة العادية!</h3>
+          <p>بعد التركيب، تكلّم مع الـ AI بشكل طبيعي بالعربي (أو انسخ أي برومبت جاهز من البطاقة) وهو سيشغّل السكيل تلقائياً.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ready Prompts Section -->
+  <section id="prompts" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">جمل جاهزة للنسخ (جرّبها فوراً)</h2>
+          <p class="section-desc">انسخ أي جملة وأرسلها لـ Antigravity لتشغيل السكيل المناسبة فوراً.</p>
+        </div>
+      </div>
+
+      <div id="promptsGrid" class="prompts-grid">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Antigravity Skills Hub — صُمم لجمع أقوى أدوات GitHub للموشن جرافيك وتطوير المواقع في مكان واحد.</p>
+    </div>
+  </footer>
+
+  <!-- Skill Viewer Modal -->
+  <div id="skillModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span id="modalBadge" class="badge">SKILL.md</span>
+          <h3 id="modalTitle">اسم السكيل</h3>
+        </div>
+        <button id="modalCloseBtn" class="icon-btn" type="button" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="modal-body">
+        <pre id="modalCode" class="modal-code" dir="auto"></pre>
+      </div>
+      <div class="modal-footer">
+        <button id="modalCopyBtn" class="btn btn-primary" type="button">نسخ المحتوى</button>
+        <button id="modalInstallBtn" class="btn btn-secondary" type="button">نسخ أمر تثبيت هذه السكيل</button>
+        <button id="modalDownloadBtn" class="btn btn-secondary" type="button">تحميل SKILL.md</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="skills-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
